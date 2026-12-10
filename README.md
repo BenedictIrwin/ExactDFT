@@ -119,7 +119,7 @@ The LDA correlation paper covers PW92, VWN5, Hedin–Lundqvist, Wigner, Chachiyo
 
 | Level | Paper | Status | Date |
 |---|---|---|---|
-| Mixed: exact exchange, Hartree, 2D LDA, Thomas–Fermi | [Exact exchange, Hartree and local functionals of filled shells of two-dimensional hydrogen](hydrogen-2d/mixed/filled-shells.pdf) | exchange sum fitted and checked on shells 26–33, not proven; probably new | 10 Dec 2026 |
+| Mixed: exact exchange, Hartree, 2D LDA, Thomas–Fermi | [Exact exchange, Hartree and local functionals of filled shells of two-dimensional hydrogen](hydrogen-2d/mixed/filled-shells.pdf) | exchange sum fitted and checked on shells 26–34, not proven; probably new | 10 Dec 2026 |
 
 ## Hooke's atom
 
