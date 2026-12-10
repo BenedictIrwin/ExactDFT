@@ -18,14 +18,19 @@ The density model (LCAO, promolecule, Heitler–London, frozen determinant) is p
 
 | System | Levels of theory |
 |---|---|
-| [hydrogen](#hydrogen-atom) | PBE, SCAN, B97, short-range LDA, Hartree–Fock integrals |
-| [hydrogenic-ions](#hydrogen-like-and-helium-like-ions) | relativistic LDA, LYP |
+| [hydrogen](#hydrogen-atom) | PBE, RPBE, B86b, SCAN, B97, short-range LDA, Hartree–Fock integrals, mixed |
+| [hydrogenic-ions](#hydrogen-like-and-helium-like-ions) | relativistic LDA, LDA correlation, PBE, LYP, mixed |
 | [rydberg-atoms](#rydberg-atoms) | Hartree–Fock integrals |
 | [h2plus](#h₂) | mixed: LSDA exchange and Thomas–Fermi |
 | [h2](#h₂-1) | mixed: LSDA exchange, Thomas–Fermi and von Weizsäcker |
 | [closed-shell-pairs](#closed-shell-atom-pairs) | mixed: Gordon–Kim |
 | [hubbard](#hubbard-chains) | exact functional |
-| [general](#general) | short-range LDA, exact functional |
+| [hydrogen-2d](#two-dimensional-hydrogen) | mixed: exact exchange, Hartree, 2D LDA |
+| [hookes-atom, hookes-atom-2d](#hookes-atom) | Hartree and exact exchange |
+| [harmonic-oscillator, -1d, -2d](#harmonic-oscillators) | Thomas–Fermi, Hartree and exact exchange, mixed |
+| [landau-level](#landau-levels) | mixed |
+| [spherical-box](#spherical-box) | mixed |
+| [general](#general) | short-range LDA, exact functional, mixed |
 
 ## Hydrogen atom
 
@@ -84,6 +89,86 @@ He₂, Li⁺–He, Be²⁺–He, Li⁺₂ and He–H⁻, for the promolecule and
 | Exact functional | [Exact learning of density functionals: Hubbard dimer and trimer, Hartree and PBE exchange](hubbard/exact-functional/learning-density-functionals.pdf) | dimer known; trimer new | 30 Nov 2026 |
 
 The recovered polynomial equations are in the same folder: [two-site](hubbard/exact-functional/hubbard_2_sites.txt), [symmetric three-site](hubbard/exact-functional/hubbard_3_sites.txt) and [full three-site dual](hubbard/exact-functional/trimer_dual.txt). The paper also recovers the Hartree kernel and PBE exchange enhancement from integrated energies as calibrations.
+
+## Hydrogen atom, more functionals
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| RPBE | [The RPBE exchange energy of the hydrogen atom as an incomplete gamma function](hydrogen/rpbe/rpbe-exchange.pdf) | value known; form probably known | 9 Dec 2026 |
+| B86b | [The B86b exchange energy of the hydrogen atom in closed form](hydrogen/b86b/b86b-exchange.pdf) | new | 9 Dec 2026 |
+| Mixed: GGA exchange | [Exchange energies of the hydrogen atom for the PBE, RPBE and SOGGA families in closed form](hydrogen/mixed/gga-exchange-family.pdf) | new forms of known values | 10 Dec 2026 |
+| Mixed: meta-GGA exchange | [MS0, MS1, MS2 and MVS meta-GGA exchange of the hydrogen atom in closed form](hydrogen/mixed/meta-gga-exchange.pdf) | new forms of known values | 10 Dec 2026 |
+| Mixed: kinetic GGAs | [Kinetic GGA energies of the hydrogen atom as inverse tangent integrals](hydrogen/mixed/kinetic-gga.pdf) | value known; form new | 9 Dec 2026 |
+| Mixed: every GGA | [One Mellin–Barnes formula for the GGA energies of the hydrogen atom](hydrogen/mixed/gga-mellin-barnes.pdf) | standard method; the unification is new | 10 Dec 2026 |
+
+RPBE exchange of hydrogen is −0.311187932264154 Ha and B86b −0.308901557072783 Ha. The family paper covers PBE, revPBE, PBEsol, XPBE, PBEfe, PBEmol, RPBE, SOGGA and SOGGA11, and gives PBEmol's μ as an exact root, 0.27583183887714557706. The Mellin–Barnes paper gives one residue formula for ∫t²e^(−at)(1 + xe^t)^(−p) dt, which covers the hydrogen GGA papers.
+
+## Hydrogen-like and helium-like ions, more functionals
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| LDA correlation | [LDA correlation energies of exponential densities as polylogarithms at the roots of each functional](hydrogenic-ions/lda-correlation/exponential-density-polylogarithms.pdf) | new form | 9 Dec 2026 |
+| PBE | [The high-density limits of PBE correlation for one- and two-electron ions in closed form](hydrogenic-ions/pbe/pbe-correlation-high-density-limit.pdf) | new form; value known approximately | 9 Dec 2026 |
+| LYP | [The LYP gradient terms of two-electron ions through Tricomi's confluent hypergeometric function](hydrogenic-ions/lyp/lyp-gradient-terms.pdf) | new form | 10 Dec 2026 |
+| Mixed: LSDA exchange, Thomas–Fermi | [LSDA exchange and Thomas–Fermi energies of hydrogenic orbital densities, and their thin-shell and Rydberg limits](hydrogenic-ions/mixed/orbital-densities.pdf) | elementary forms; limits probably new | 10 Dec 2026 |
+| Mixed: Hartree, exact exchange, LSDA, Thomas–Fermi | [Hartree, exact exchange, LSDA exchange and Thomas–Fermi energies of a filled hydrogenic shell](hydrogenic-ions/mixed/filled-shells.pdf) | probably new | 10 Dec 2026 |
+
+The LDA correlation paper covers PW92, VWN5, Hedin–Lundqvist, Wigner, Chachiyo and PZ81 on any density n₀e^(−βr). As ζ → ∞, PBE correlation of 1s² tends to −0.0478948225911 Ha and of 1s to −0.0058925007298 Ha. The LYP paper reproduces helium's −0.0438847786045984176198 Ha.
+
+## Two-dimensional hydrogen
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Mixed: exact exchange, Hartree, 2D LDA, Thomas–Fermi | [Exact exchange, Hartree and local functionals of filled shells of two-dimensional hydrogen](hydrogen-2d/mixed/filled-shells.pdf) | exchange sum fitted and checked on shells 26–33, not proven; probably new | 10 Dec 2026 |
+
+## Hooke's atom
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Hartree, exact exchange | [The Hartree energy of Hooke's atom in closed form](hookes-atom/hartree-fock/hartree-energy.pdf) | new closed form of a known number | 10 Dec 2026 |
+| Hartree, exact exchange | [Hartree energy of the two-dimensional Hooke's atom in closed form](hookes-atom-2d/hartree-fock/hartree-energy.pdf) | probably new | 10 Dec 2026 |
+
+For the exact k = 1/4 state, J = 1.03025039126029917532 Ha, with arctan √2. Both papers also treat the second exact state (ω = 1/10 in 3D, ω = 1/6 in 2D). For a two-electron singlet the exact exchange is −J/2.
+
+## Harmonic oscillators
+
+| System | Level | Paper | Status | Date |
+|---|---|---|---|---|
+| 1D | Thomas–Fermi | [The Thomas–Fermi kinetic energy of the filled one-dimensional oscillator](harmonic-oscillator-1d/thomas-fermi/filled-levels.pdf) | recurrence fitted, not proven; probably new | 10 Dec 2026 |
+| 1D | Hartree, exact exchange | [Hartree and exact exchange of the filled one-dimensional oscillator with the linear kernel](harmonic-oscillator-1d/hartree-fock/linear-kernel.pdf) | probably new | 10 Dec 2026 |
+| 2D | Mixed | [Hartree, exact exchange and LDA exchange of filled shells of the two-dimensional oscillator](harmonic-oscillator-2d/mixed/filled-shells.pdf) | probably new | 10 Dec 2026 |
+| 3D | Mixed | [Hartree, exact exchange, LSDA exchange and Thomas–Fermi energies of a filled oscillator shell](harmonic-oscillator/mixed/filled-shells.pdf) | probably new | 10 Dec 2026 |
+| 1D, 2D, 3D | Mixed: contact interaction | [First-order contact interaction energy of filled oscillator shells in one, two and three dimensions](harmonic-oscillator/mixed/contact-interaction.pdf) | 2D closed-shell result known; the rest probably new | 10 Dec 2026 |
+
+The filled-shell energies are finite sums derived from Mehler's kernel, with recurrences, generating functions in complete elliptic integrals and large-N expansions whose constants are identified to 20 digits or more. In the 3D, 2D and 2D-hydrogen shells the exchange logarithm comes with γ + 6 log 2 or γ + 4 log 2.
+
+## Landau levels
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Mixed: Hartree, exact exchange, 2D LSDA | [Hartree and exact exchange of the filled lowest-Landau-level droplet](landau-level/mixed/filled-droplet.pdf) | recurrences checked to N = 160, not proven; probably new | 10 Dec 2026 |
+
+The ν = 1 droplet of N electrons has E_x = −√(π/8)N + (√2/2π)N^(1/2) + …, and 2D LSDA exchange tends to 16/(3π^(3/2)) = 0.9578 of exact. The paper also treats the Landau levels n = 1 to 6.
+
+## Spherical box
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Mixed: self-energy, LSDA exchange, Thomas–Fermi | [Self-energy, LSDA exchange and Thomas–Fermi energy of s states in a spherical box](spherical-box/mixed/s-states.pdf) | probably new | 10 Dec 2026 |
+
+## Hubbard chains and rings
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Exact functional | [Exact density functionals of two electrons on Hubbard chains and rings](hubbard/exact-functional/chains-and-rings.pdf) | new | 9 Dec 2026 |
+
+The exact functionals of symmetric 4-, 5- and 6-site chains are polynomials of degree 20, 34 and 48 in F, and of 3- to 6-site rings of degree 10, 28, 40 and 78. They are in the same folder: [4](hubbard/exact-functional/hubbard_4_sites.txt), [5](hubbard/exact-functional/hubbard_5_sites.txt) and [6 sites](hubbard/exact-functional/hubbard_6_sites.txt); rings of [3](hubbard/exact-functional/ring_3.txt), [4](hubbard/exact-functional/ring_4.txt), [5](hubbard/exact-functional/ring_5.txt) and [6](hubbard/exact-functional/ring_6.txt) sites.
+
+## General, more results
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Mixed: self-energy, LSDA exchange | [Self-energy and LSDA exchange of highly excited s states in power-law potentials, and of oscillator circular states](general/mixed/excited-s-states.pdf) | elementary; constants probably new | 10 Dec 2026 |
 
 ## General
 
