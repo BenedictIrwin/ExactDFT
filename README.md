@@ -6,6 +6,8 @@ A density functional assigns an energy to a whole electron density. Approximate 
 
 Every paper states what is proved, what is computed exactly and what is checked numerically, and what the earlier literature already had. The *status* column gives the result of our literature search when the paper was written: **new** means a partial search found no earlier statement of the result; **known** means the result, or its main input, is in the literature and the paper adds a new form, a check or a correction.
 
+The [17 December 2026 collection](DECEMBER-REVIEW.md) brings together twelve papers on exact functionals for model systems. It includes proofs of the planar exchange sum and the lowest Landau level recurrences. Literature priority for this collection remains open.
+
 ## Layout
 
 Papers are filed by the system the density describes, then by the level of theory:
