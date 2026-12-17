@@ -29,6 +29,7 @@ The density model (LCAO, promolecule, Heitler–London, frozen determinant) is p
 | [h4](#h₄) | exact functional |
 | [o2](#o₂-so-and-s₂) | exact functional for O₂, SO and S₂ |
 | [benzene](#benzene) | exact functional |
+| [halogens](#f₂-clf-and-cl₂) | all-electron STO-3G density functional |
 | [closed-shell-pairs](#closed-shell-atom-pairs) | mixed: Gordon–Kim |
 | [hubbard](#hubbard-chains) | exact functional |
 | [hydrogen-2d](#two-dimensional-hydrogen) | mixed: exact exchange, Hartree, 2D LDA |
@@ -105,6 +106,12 @@ The Eckart paper also covers H⁻, He and Li⁺-like atoms, which share its Appe
 | Level | Paper | Status | Date |
 |---|---|---|---|
 | Exact functional, six π orbitals on the Kekulé density disc | [The density functional between the two Kekulé structures of benzene](benzene/exact-functional/benzene.pdf) | priority open | 17 Dec 2026 |
+
+## F₂, ClF and Cl₂
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Exact ensemble functional in STO-3G, all electrons (pp. 4–5) | [Cusps inside the density domain of chlorine monofluoride and chlorine](halogens/exact-functional/halogens.pdf) | priority open | 17 Dec 2026 |
 
 ## Closed-shell atom pairs
 
