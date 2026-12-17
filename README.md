@@ -26,6 +26,7 @@ The density model (LCAO, promolecule, Heitler–London, frozen determinant) is p
 | [h2plus](#h₂) | mixed: LSDA exchange and Thomas–Fermi |
 | [h2](#h₂-1) | exact functional, mixed: LSDA exchange, Thomas–Fermi and von Weizsäcker |
 | [h3plus](#h₃) | exact functional |
+| [h4](#h₄) | exact functional |
 | [closed-shell-pairs](#closed-shell-atom-pairs) | mixed: Gordon–Kim |
 | [hubbard](#hubbard-chains) | exact functional |
 | [hydrogen-2d](#two-dimensional-hydrogen) | mixed: exact exchange, Hartree, 2D LDA |
@@ -84,6 +85,12 @@ The Eckart paper also covers H⁻, He and Li⁺-like atoms, which share its Appe
 | Level | Paper | Status | Date |
 |---|---|---|---|
 | Exact functional, three orbitals | [A corner in the density functional of triangular H₃⁺ and a change of sign in its electric response](h3plus/exact-functional/triangle.pdf) | priority open | 17 Dec 2026 |
+
+## H₄
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Exact functional, four orbitals | [Three changes of spin in the density functional of square H₄](h4/exact-functional/square.pdf) | priority open | 17 Dec 2026 |
 
 ## Closed-shell atom pairs
 
