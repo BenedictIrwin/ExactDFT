@@ -24,7 +24,8 @@ The density model (LCAO, promolecule, Heitler–London, frozen determinant) is p
 | [hydrogenic-ions](#hydrogen-like-and-helium-like-ions) | relativistic LDA, LDA correlation, PBE, LYP, mixed |
 | [rydberg-atoms](#rydberg-atoms) | Hartree–Fock integrals |
 | [h2plus](#h₂) | mixed: LSDA exchange and Thomas–Fermi |
-| [h2](#h₂-1) | mixed: LSDA exchange, Thomas–Fermi and von Weizsäcker |
+| [h2](#h₂-1) | exact functional, mixed: LSDA exchange, Thomas–Fermi and von Weizsäcker |
+| [h3plus](#h₃) | exact functional |
 | [closed-shell-pairs](#closed-shell-atom-pairs) | mixed: Gordon–Kim |
 | [hubbard](#hubbard-chains) | exact functional |
 | [hydrogen-2d](#two-dimensional-hydrogen) | mixed: exact exchange, Hartree, 2D LDA |
@@ -71,10 +72,18 @@ Both use nonrelativistic Slater 1s densities, so the relativistic forms are exac
 
 | Level | Paper | Status | Date |
 |---|---|---|---|
+| Exact functional | [The cost of freezing the density of a stretched hydrogen molecule](h2/exact-functional/frozen-density-dispersion.pdf) | priority open | 17 Dec 2026 |
+| Exact functional, two orbitals | [An exact two-orbital Coulomb functional for the hydrogen molecule and helium hydride ion](h2/exact-functional/two-orbital-coulomb.pdf) | priority open | 17 Dec 2026 |
 | Mixed: LSDA exchange, Thomas–Fermi, von Weizsäcker | [Exchange, Thomas–Fermi and von Weizsäcker energies of the H₂ promolecule and Heitler–London densities in closed form](h2/mixed/promolecule-and-heitler-london.pdf) | new | 29 Nov 2026 |
 | Mixed: LSDA exchange, Thomas–Fermi, von Weizsäcker | [The H₂ triplet and the Eckart open-shell two-electron atoms](h2/mixed/triplet-and-eckart-atoms.pdf) | new | 29 Nov 2026 |
 
 The Eckart paper also covers H⁻, He and Li⁺-like atoms, which share its Appell F₁ function with the H₂ triplet.
+
+## H₃⁺
+
+| Level | Paper | Status | Date |
+|---|---|---|---|
+| Exact functional, three orbitals | [A corner in the density functional of triangular H₃⁺ and a change of sign in its electric response](h3plus/exact-functional/triangle.pdf) | priority open | 17 Dec 2026 |
 
 ## Closed-shell atom pairs
 
